@@ -1,0 +1,4 @@
+baseURL = 'https://new-notes.pages.dev/'
+locale = 'zh-cn'
+title = '新境'
+theme = 'stack'
